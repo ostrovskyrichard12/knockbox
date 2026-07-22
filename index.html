@@ -1,0 +1,1501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Knockbox | Specialty Coffee Kiosk & Outdoor Garden in Vienna (Karlsplatz)</title>
+  
+  <meta name="description" content="Knockbox is Vienna's premier specialty coffee stand at Karlsplatz (Treitlstraße 1, 1040 Wien). In-house roasted espresso, artisanal pastries, Oatly milk options, and vibrant park-side seating. Open daily from 7:00 AM.">
+  <meta name="keywords" content="Knockbox Vienna, Specialty Coffee Karlsplatz, Coffee Stand 1040 Wien, Best Espresso Vienna, Dirty Chai Vienna, TU Wien Coffee">
+  <meta name="author" content="Knockbox Vienna">
+  
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Knockbox | Specialty Coffee Kiosk Vienna">
+  <meta property="og:description" content="Iconic park-side coffee stand serving in-house roasted specialty coffee, croissants, and dirty chais right at Karlsplatz, Vienna.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1200&q=80">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Knockbox",
+    "image": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1200&q=80",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Treitlstraße 1",
+      "addressLocality": "Wien",
+      "postalCode": "1040",
+      "addressCountry": "AT"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 48.1983,
+      "longitude": 16.3689
+    },
+    "url": "https://www.facebook.com/Knockbox-531909790304437",
+    "telephone": "+43100000000",
+    "priceRange": "€1-10",
+    "rating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "reviewCount": "368"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "07:00",
+        "closes": "18:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Saturday", "Sunday"],
+        "opens": "09:30",
+        "closes": "18:00"
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    /* -----------------------------------------------------------
+       ROOT VARIABLES & THEME CONFIGURATION
+    ----------------------------------------------------------- */
+    :root {
+      --clr-espresso: #1B1512;
+      --clr-roast-dark: #2C221E;
+      --clr-terracotta: #C86D51;
+      --clr-caramel: #D48C46;
+      --clr-cream-bg: #FAF7F2;
+      --clr-cream-card: #FFFFFF;
+      --clr-text-main: #2D2825;
+      --clr-text-muted: #6B635B;
+      --clr-border: #E8E2D9;
+      --clr-gold: #D4AF37;
+
+      --ff-heading: 'Playfair Display', Georgia, serif;
+      --ff-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+      --transition-smooth: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+      --shadow-sm: 0 4px 20px rgba(27, 21, 18, 0.04);
+      --shadow-md: 0 12px 35px rgba(27, 21, 18, 0.08);
+      --shadow-lg: 0 24px 50px rgba(27, 21, 18, 0.12);
+      
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --radius-full: 9999px;
+    }
+
+    /* -----------------------------------------------------------
+       BASE & RESET
+    ----------------------------------------------------------- */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: var(--ff-body);
+      background-color: var(--clr-cream-bg);
+      color: var(--clr-text-main);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: var(--ff-heading);
+      color: var(--clr-espresso);
+      line-height: 1.2;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+      transition: var(--transition-smooth);
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1240px;
+      margin: 0 auto;
+    }
+
+    .section-padding {
+      padding: 100px 0;
+    }
+
+    /* -----------------------------------------------------------
+       TYPOGRAPHY COMPONENTS
+    ----------------------------------------------------------- */
+    .badge-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 16px;
+      background: rgba(200, 109, 81, 0.1);
+      color: var(--clr-terracotta);
+      font-weight: 600;
+      font-size: 0.85rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      border-radius: var(--radius-full);
+      border: 1px solid rgba(200, 109, 81, 0.2);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 60px;
+    }
+
+    .section-header h2 {
+      font-size: 2.75rem;
+      margin: 16px 0 20px;
+      letter-spacing: -0.02em;
+    }
+
+    .section-header p {
+      color: var(--clr-text-muted);
+      font-size: 1.1rem;
+    }
+
+    /* -----------------------------------------------------------
+       BUTTONS & INTERACTION
+    ----------------------------------------------------------- */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 16px 32px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border-radius: var(--radius-full);
+      transition: var(--transition-smooth);
+      cursor: pointer;
+      border: 2px solid transparent;
+    }
+
+    .btn-primary {
+      background-color: var(--clr-espresso);
+      color: #FFFFFF;
+      box-shadow: 0 10px 25px rgba(27, 21, 18, 0.25);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--clr-terracotta);
+      transform: translateY(-3px);
+      box-shadow: 0 14px 30px rgba(200, 109, 81, 0.35);
+    }
+
+    .btn-outline {
+      border-color: var(--clr-espresso);
+      color: var(--clr-espresso);
+      background: transparent;
+    }
+
+    .btn-outline:hover {
+      background-color: var(--clr-espresso);
+      color: #FFFFFF;
+      transform: translateY(-3px);
+    }
+
+    /* -----------------------------------------------------------
+       HEADER & NAVIGATION
+    ----------------------------------------------------------- */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      padding: 24px 0;
+      transition: var(--transition-smooth);
+    }
+
+    .navbar.scrolled {
+      background: rgba(250, 247, 242, 0.95);
+      backdrop-filter: blur(12px);
+      padding: 16px 0;
+      box-shadow: var(--shadow-sm);
+      border-bottom: 1px solid var(--clr-border);
+    }
+
+    .navbar .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-family: var(--ff-heading);
+      font-size: 1.8rem;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: var(--clr-espresso);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo-badge {
+      width: 36px;
+      height: 36px;
+      background: var(--clr-terracotta);
+      color: #FFF;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 36px;
+      list-style: none;
+    }
+
+    .nav-link {
+      font-weight: 500;
+      font-size: 0.95rem;
+      color: var(--clr-text-main);
+      position: relative;
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0%;
+      height: 2px;
+      background-color: var(--clr-terracotta);
+      transition: var(--transition-smooth);
+    }
+
+    .nav-link:hover::after {
+      width: 100%;
+    }
+
+    .mobile-toggle {
+      display: none;
+      background: none;
+      border: none;
+      font-size: 1.5rem;
+      color: var(--clr-espresso);
+      cursor: pointer;
+    }
+
+    /* -----------------------------------------------------------
+       HERO SECTION
+    ----------------------------------------------------------- */
+    .hero {
+      padding-top: 170px;
+      padding-bottom: 110px;
+      position: relative;
+      background: linear-gradient(135deg, #FAF7F2 0%, #F3ECE1 100%);
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .hero-content h1 {
+      font-size: 3.8rem;
+      margin: 20px 0 24px;
+      letter-spacing: -0.03em;
+    }
+
+    .hero-content h1 span {
+      color: var(--clr-terracotta);
+      font-style: italic;
+    }
+
+    .hero-content p {
+      font-size: 1.2rem;
+      color: var(--clr-text-muted);
+      margin-bottom: 36px;
+      max-width: 520px;
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .hero-stats {
+      margin-top: 50px;
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      padding-top: 30px;
+      border-top: 1px solid var(--clr-border);
+    }
+
+    .stat-item h3 {
+      font-size: 2.2rem;
+      color: var(--clr-espresso);
+    }
+
+    .stat-item p {
+      font-size: 0.88rem;
+      margin: 0;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .hero-image-wrapper {
+      position: relative;
+    }
+
+    .hero-img-main {
+      width: 100%;
+      height: 520px;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+      object-fit: cover;
+    }
+
+    .floating-card {
+      position: absolute;
+      bottom: -25px;
+      left: -30px;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(16px);
+      padding: 20px 24px;
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-md);
+      border: 1px solid rgba(255, 255, 255, 0.8);
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      max-width: 280px;
+    }
+
+    .floating-card .icon-box {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: #FEF3EB;
+      color: var(--clr-terracotta);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      flex-shrink: 0;
+    }
+
+    /* -----------------------------------------------------------
+       ABOUT SECTION
+    ----------------------------------------------------------- */
+    .about {
+      background-color: var(--clr-cream-card);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 70px;
+      align-items: center;
+    }
+
+    .about-gallery {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      position: relative;
+    }
+
+    .about-img {
+      border-radius: var(--radius-md);
+      height: 280px;
+      width: 100%;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .about-img-tall {
+      grid-row: span 2;
+      height: 100%;
+      min-height: 380px;
+    }
+
+    .about-content h2 {
+      font-size: 2.6rem;
+      margin: 16px 0 24px;
+    }
+
+    .about-content p {
+      color: var(--clr-text-muted);
+      margin-bottom: 20px;
+      font-size: 1.05rem;
+    }
+
+    .feature-list {
+      list-style: none;
+      margin: 30px 0 40px;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .feature-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .feature-item i {
+      color: var(--clr-terracotta);
+      font-size: 1.1rem;
+    }
+
+    /* -----------------------------------------------------------
+       MENU / SERVICES SECTION
+    ----------------------------------------------------------- */
+    .menu-section {
+      background-color: var(--clr-cream-bg);
+    }
+
+    .menu-tabs {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 50px;
+      flex-wrap: wrap;
+    }
+
+    .tab-btn {
+      padding: 12px 24px;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--clr-border);
+      background: var(--clr-cream-card);
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: var(--clr-text-muted);
+      cursor: pointer;
+      transition: var(--transition-smooth);
+    }
+
+    .tab-btn.active, .tab-btn:hover {
+      background: var(--clr-espresso);
+      color: #FFFFFF;
+      border-color: var(--clr-espresso);
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+      gap: 30px;
+    }
+
+    .menu-card {
+      background: var(--clr-cream-card);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      border: 1px solid var(--clr-border);
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition-smooth);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .menu-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--clr-caramel);
+    }
+
+    .menu-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 12px;
+    }
+
+    .menu-card h3 {
+      font-size: 1.3rem;
+      font-weight: 700;
+    }
+
+    .menu-price {
+      font-family: var(--ff-heading);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--clr-terracotta);
+      background: rgba(200, 109, 81, 0.08);
+      padding: 4px 12px;
+      border-radius: var(--radius-sm);
+    }
+
+    .menu-card p {
+      color: var(--clr-text-muted);
+      font-size: 0.92rem;
+      margin-bottom: 16px;
+    }
+
+    .menu-tags {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .tag {
+      font-size: 0.75rem;
+      padding: 4px 10px;
+      border-radius: var(--radius-full);
+      background: #F2EDE4;
+      color: var(--clr-text-muted);
+      font-weight: 600;
+    }
+
+    /* -----------------------------------------------------------
+       WHY CHOOSE US SECTION
+    ----------------------------------------------------------- */
+    .why-us {
+      background-color: var(--clr-espresso);
+      color: #FFFFFF;
+      position: relative;
+    }
+
+    .why-us h2, .why-us .section-header p {
+      color: #FFFFFF;
+    }
+
+    .why-us .section-header p {
+      opacity: 0.8;
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+    }
+
+    .why-card {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 36px 28px;
+      border-radius: var(--radius-md);
+      transition: var(--transition-smooth);
+    }
+
+    .why-card:hover {
+      background: rgba(255, 255, 255, 0.09);
+      transform: translateY(-5px);
+      border-color: var(--clr-caramel);
+    }
+
+    .why-icon {
+      width: 60px;
+      height: 60px;
+      border-radius: var(--radius-sm);
+      background: rgba(200, 109, 81, 0.2);
+      color: var(--clr-caramel);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.6rem;
+      margin-bottom: 24px;
+    }
+
+    .why-card h3 {
+      color: #FFFFFF;
+      font-size: 1.35rem;
+      margin-bottom: 12px;
+    }
+
+    .why-card p {
+      color: rgba(255, 255, 255, 0.7);
+      font-size: 0.95rem;
+    }
+
+    /* -----------------------------------------------------------
+       REVIEWS SECTION
+    ----------------------------------------------------------- */
+    .reviews {
+      background-color: var(--clr-cream-card);
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 30px;
+    }
+
+    .review-card {
+      background: var(--clr-cream-bg);
+      border-radius: var(--radius-md);
+      padding: 32px;
+      border: 1px solid var(--clr-border);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .review-stars {
+      color: var(--clr-gold);
+      font-size: 0.9rem;
+      margin-bottom: 16px;
+    }
+
+    .review-text {
+      font-style: italic;
+      color: var(--clr-text-main);
+      font-size: 1rem;
+      margin-bottom: 24px;
+      line-height: 1.7;
+    }
+
+    .review-author {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .author-avatar {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: var(--clr-terracotta);
+      color: #FFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 1.1rem;
+    }
+
+    .author-info h4 {
+      font-size: 1rem;
+      font-family: var(--ff-body);
+      font-weight: 700;
+    }
+
+    .author-info p {
+      font-size: 0.8rem;
+      color: var(--clr-text-muted);
+    }
+
+    /* -----------------------------------------------------------
+       GALLERY SECTION
+    ----------------------------------------------------------- */
+    .gallery {
+      background-color: var(--clr-cream-bg);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .gallery-item {
+      position: relative;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      height: 280px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: var(--transition-smooth);
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.08);
+    }
+
+    .gallery-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(27, 21, 18, 0.7), transparent);
+      opacity: 0;
+      transition: var(--transition-smooth);
+      display: flex;
+      align-items: flex-end;
+      padding: 20px;
+      color: #FFF;
+    }
+
+    .gallery-item:hover .gallery-overlay {
+      opacity: 1;
+    }
+
+    /* -----------------------------------------------------------
+       CONTACT & LOCATION SECTION
+    ----------------------------------------------------------- */
+    .contact {
+      background-color: var(--clr-cream-card);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 60px;
+    }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    .info-card {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+    }
+
+    .info-icon {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: #FEF3EB;
+      color: var(--clr-terracotta);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      flex-shrink: 0;
+    }
+
+    .info-details h3 {
+      font-size: 1.15rem;
+      margin-bottom: 6px;
+      font-family: var(--ff-body);
+      font-weight: 700;
+    }
+
+    .info-details p, .info-details a {
+      color: var(--clr-text-muted);
+      font-size: 0.95rem;
+    }
+
+    .map-container {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      height: 100%;
+      min-height: 400px;
+    }
+
+    .map-container iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    /* -----------------------------------------------------------
+       FOOTER
+    ----------------------------------------------------------- */
+    .footer {
+      background-color: var(--clr-espresso);
+      color: rgba(255, 255, 255, 0.7);
+      padding: 80px 0 30px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1.5fr;
+      gap: 50px;
+      margin-bottom: 60px;
+    }
+
+    .footer-brand .logo {
+      color: #FFFFFF;
+      margin-bottom: 20px;
+    }
+
+    .footer-brand p {
+      font-size: 0.95rem;
+      line-height: 1.7;
+      max-width: 320px;
+    }
+
+    .footer-col h4 {
+      color: #FFFFFF;
+      font-family: var(--ff-body);
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 24px;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .footer-links a {
+      color: rgba(255, 255, 255, 0.7);
+      font-size: 0.95rem;
+    }
+
+    .footer-links a:hover {
+      color: var(--clr-caramel);
+    }
+
+    .social-links {
+      display: flex;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .social-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.08);
+      color: #FFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition-smooth);
+    }
+
+    .social-icon:hover {
+      background: var(--clr-terracotta);
+      transform: translateY(-3px);
+    }
+
+    .footer-bottom {
+      padding-top: 30px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.88rem;
+    }
+
+    /* -----------------------------------------------------------
+       ANIMATIONS & RESPONSIVENESS
+    ----------------------------------------------------------- */
+    .fade-in-up {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    }
+
+    .fade-in-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 992px) {
+      .hero-grid, .about-grid, .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .hero-content h1 {
+        font-size: 3rem;
+      }
+
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .mobile-toggle {
+        display: block;
+      }
+
+      .nav-menu {
+        position: fixed;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background: var(--clr-cream-bg);
+        flex-direction: column;
+        padding: 30px 0;
+        gap: 20px;
+        box-shadow: var(--shadow-md);
+        transform: translateY(-150%);
+        transition: var(--transition-smooth);
+      }
+
+      .nav-menu.active {
+        transform: translateY(0);
+      }
+
+      .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+        gap: 16px;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="logo">
+        <span class="logo-badge"><i class="fa-solid fa-mug-hot"></i></span>
+        Knockbox
+      </a>
+      
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#about" class="nav-link">About Us</a></li>
+        <li><a href="#menu" class="nav-link">Menu Highlights</a></li>
+        <li><a href="#why-us" class="nav-link">Why Knockbox</a></li>
+        <li><a href="#reviews" class="nav-link">Reviews</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#contact" class="nav-link">Visit Us</a></li>
+      </ul>
+
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content fade-in-up">
+          <span class="badge-pill">
+            <i class="fa-solid fa-location-dot"></i> Karlsplatz · Vienna 1040
+          </span>
+          <h1>Vienna’s Favorite <span>Specialty Coffee</span> Stand</h1>
+          <p>Situated right beside Resselpark and TU Wien, Knockbox turns your morning routine into an artisanal coffee experience with in-house roasts, fresh pastries, and swift service.</p>
+          
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">
+              <i class="fa-solid fa-compass"></i> Find Us On Map
+            </a>
+            <a href="#menu" class="btn btn-outline">
+              View Menu
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <h3>4.8 ★</h3>
+              <p>360+ Reviews</p>
+            </div>
+            <div class="stat-item">
+              <h3>07:00</h3>
+              <p>Early Opening</p>
+            </div>
+            <div class="stat-item">
+              <h3>100%</h3>
+              <p>Specialty Beans</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-image-wrapper fade-in-up">
+          <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1000&q=80" alt="Knockbox Specialty Espresso" class="hero-img-main">
+          
+          <div class="floating-card">
+            <div class="icon-box">
+              <i class="fa-solid fa-heart"></i>
+            </div>
+            <div>
+              <h4 style="font-size: 0.95rem; font-weight: 700;">Top Student & Local Pick</h4>
+              <p style="font-size: 0.8rem; color: var(--clr-text-muted);">In-house roasted beans & Oatly milk</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="about section-padding" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-gallery fade-in-up">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80" alt="Espresso extraction" class="about-img about-img-tall">
+          <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=600&q=80" alt="Fresh croissants" class="about-img">
+          <img src="https://images.unsplash.com/photo-1517256064527-09c73fc73e38?auto=format&fit=crop&w=600&q=80" alt="Barista preparing drinks" class="about-img">
+        </div>
+
+        <div class="about-content fade-in-up">
+          <span class="badge-pill">The Knockbox Story</span>
+          <h2>From Kiosk Kaffeestand to Vienna's Coffee Cult</h2>
+          <p>What was once a historic kiosk near Vienna's Technical University (TU Wien) at Karlsplatz has evolved into one of the city's most beloved specialty coffee destinations.</p>
+          <p>We believe great coffee should be fast, uncompromisingly delicious, and accessible to everyone—whether you are rushing to a morning lecture, going for a bike ride through Karlsplatz, or taking a relaxed moment in our outdoor pop-up garden.</p>
+
+          <ul class="feature-list">
+            <li class="feature-item"><i class="fa-solid fa-check-circle"></i> In-House Roasted Beans</li>
+            <li class="feature-item"><i class="fa-solid fa-check-circle"></i> Bio & Oatly Milk Options</li>
+            <li class="feature-item"><i class="fa-solid fa-check-circle"></i> Cashless & Contactless</li>
+            <li class="feature-item"><i class="fa-solid fa-check-circle"></i> Bring Your Own Cup Discount</li>
+          </ul>
+
+          <a href="#contact" class="btn btn-primary">Visit Treitlstraße 1</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="menu-section section-padding" id="menu">
+    <div class="container">
+      <div class="section-header fade-in-up">
+        <span class="badge-pill">Crafted with Care</span>
+        <h2>Menu Highlights</h2>
+        <p>Explore our carefully curated drinks and fresh daily pastries served right at the kiosk.</p>
+      </div>
+
+      <div class="menu-tabs fade-in-up">
+        <button class="tab-btn active" onclick="filterMenu('all')">All Items</button>
+        <button class="tab-btn" onclick="filterMenu('coffee')">Espresso & Coffee</button>
+        <button class="tab-btn" onclick="filterMenu('specials')">Specialty Drinks</button>
+        <button class="tab-btn" onclick="filterMenu('pastries')">Pastries & Bakery</button>
+      </div>
+
+      <div class="menu-grid">
+        <div class="menu-card fade-in-up" data-category="coffee">
+          <div>
+            <div class="menu-card-top">
+              <h3>Flat White</h3>
+              <span class="menu-price">€3.60</span>
+            </div>
+            <p>Double shot of house-roasted espresso micro-foamed with velvety organic milk or Oatly oat milk.</p>
+          </div>
+          <div class="menu-tags">
+            <span class="tag">Popular</span>
+            <span class="tag">Espresso</span>
+          </div>
+        </div>
+
+        <div class="menu-card fade-in-up" data-category="specials">
+          <div>
+            <div class="menu-card-top">
+              <h3>Very Dirty Chai</h3>
+              <span class="menu-price">€3.80</span>
+            </div>
+            <p>Spiced artisanal chai tea latte infused with a fresh double shot of specialty espresso.</p>
+          </div>
+          <div class="menu-tags">
+            <span class="tag">House Favorite</span>
+            <span class="tag">Spiced</span>
+          </div>
+        </div>
+
+        <div class="menu-card fade-in-up" data-category="pastries">
+          <div>
+            <div class="menu-card-top">
+              <h3>Fresh Butter Croissant</h3>
+              <span class="menu-price">€2.40</span>
+            </div>
+            <p>Golden, flaky Viennese bakery croissant baked fresh every morning.</p>
+          </div>
+          <div class="menu-tags">
+            <span class="tag">Bakery</span>
+            <span class="tag">Breakfast</span>
+          </div>
+        </div>
+
+        <div class="menu-card fade-in-up" data-category="coffee">
+          <div>
+            <div class="menu-card-top">
+              <h3>Double Espresso</h3>
+              <span class="menu-price">€2.60</span>
+            </div>
+            <p>Clean, vibrant shot extracted from our freshly roasted single-origin blend.</p>
+          </div>
+          <div class="menu-tags">
+            <span class="tag">Classic</span>
+            <span class="tag">Strong</span>
+          </div>
+        </div>
+
+        <div class="menu-card fade-in-up" data-category="coffee">
+          <div>
+            <div class="menu-card-top">
+              <h3>Cappuccino & Latte</h3>
+              <span class="menu-price">€3.40</span>
+            </div>
+            <p>Perfect ratio of steamed milk and crema. Customized with your choice of dairy or plant milk.</p>
+          </div>
+          <div class="menu-tags">
+            <span class="tag">Classic</span>
+            <span class="tag">Milk Based</span>
+          </div>
+        </div>
+
+        <div class="menu-card fade-in-up" data-category="pastries">
+          <div>
+            <div class="menu-card-top">
+              <h3>Pastas Variadas</h3>
+              <span class="menu-price">€2.80</span>
+            </div>
+            <p>Assorted sweet treats, cookies, and traditional quick bites to pair with your brew.</p>
+          </div>
+          <div class="menu-tags">
+            <span class="tag">Sweet</span>
+            <span class="tag">Daily Special</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="why-us section-padding" id="why-us">
+    <div class="container">
+      <div class="section-header fade-in-up">
+        <span class="badge-pill" style="background: rgba(255,255,255,0.1); color: var(--clr-caramel); border-color: rgba(255,255,255,0.2);">The Knockbox Experience</span>
+        <h2>Why Locals Love Us</h2>
+        <p>Combining speed, local park charm, and uncompromising specialty coffee standards.</p>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-card fade-in-up">
+          <div class="why-icon"><i class="fa-solid fa-clock"></i></div>
+          <h3>Early Opening (7 AM)</h3>
+          <p>We open early on weekdays so you can grab your essential caffeine hit before morning lectures or work in District 1.</p>
+        </div>
+
+        <div class="why-card fade-in-up">
+          <div class="why-icon"><i class="fa-solid fa-tree"></i></div>
+          <h3>Park-Side Vibes</h3>
+          <p>Located right next to Karlsplatz & Resselpark. Enjoy your coffee surrounded by green space in our outdoor pop-up garden area.</p>
+        </div>
+
+        <div class="why-card fade-in-up">
+          <div class="why-icon"><i class="fa-solid fa-seedling"></i></div>
+          <h3>Plant-Based Friendly</h3>
+          <p>Premium Oatly Oat milk, Soy milk, and Bio whole milk available for every single drink without hesitation.</p>
+        </div>
+
+        <div class="why-card fade-in-up">
+          <div class="why-icon"><i class="fa-solid fa-bolt"></i></div>
+          <h3>Lightning Fast Service</h3>
+          <p>Our skilled baristas keep lines moving fast without ever compromising extraction quality or latte art.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews section-padding" id="reviews">
+    <div class="container">
+      <div class="section-header fade-in-up">
+        <span class="badge-pill">Google Reviews</span>
+        <h2>4.8 Stars with 360+ Reviews</h2>
+        <p>Real feedback from our regular students, commuters, and international travelers.</p>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="review-card fade-in-up">
+          <div>
+            <div class="review-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-text">"Great outdoor coffee shop that opens early (7am) so it’s a great pit stop before, during or after a run/bike. I ordered a flat white, which was very well made. It was nice to sit outside beside the park!"</p>
+          </div>
+          <div class="review-author">
+            <div class="author-avatar">B</div>
+            <div class="author-info">
+              <h4>Blake Cronyn</h4>
+              <p>Local Guide · 350+ reviews</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card fade-in-up">
+          <div>
+            <div class="review-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-text">"Beautiful coffee made by amazing people. A park side coffee stand with fast service and reasonably priced drinks. Stop and get your coffee fix. Highly recommended!"</p>
+          </div>
+          <div class="review-author">
+            <div class="author-avatar">R</div>
+            <div class="author-info">
+              <h4>Rico Kanthatham</h4>
+              <p>Local Guide · 140+ reviews</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card fade-in-up">
+          <div>
+            <div class="review-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-text">"This place has been on my list to try for a while. It’s always busy when I pass by and everybody seems to be really enjoying themselves. Best dirty chai in Vienna!"</p>
+          </div>
+          <div class="review-author">
+            <div class="author-avatar">S</div>
+            <div class="author-info">
+              <h4>Shane Dunne</h4>
+              <p>Local Guide · 900+ reviews</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery section-padding" id="gallery">
+    <div class="container">
+      <div class="section-header fade-in-up">
+        <span class="badge-pill">Atmosphere</span>
+        <h2>Life Around Knockbox</h2>
+        <p>A glance at our outdoor kiosk setup, espresso artistry, and parkside morning vibes.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item fade-in-up">
+          <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=600&q=80" alt="Specialty Coffee Kiosk Vibes">
+          <div class="gallery-overlay">
+            <span>Specialty Brews</span>
+          </div>
+        </div>
+
+        <div class="gallery-item fade-in-up">
+          <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=600&q=80" alt="Latte Art Pour">
+          <div class="gallery-overlay">
+            <span>Latte Art Mastery</span>
+          </div>
+        </div>
+
+        <div class="gallery-item fade-in-up">
+          <img src="https://images.unsplash.com/photo-1509785307050-d4066910ec1e?auto=format&fit=crop&w=600&q=80" alt="Fresh Bakery Goods">
+          <div class="gallery-overlay">
+            <span>Fresh Baked Goods</span>
+          </div>
+        </div>
+
+        <div class="gallery-item fade-in-up">
+          <img src="https://images.unsplash.com/photo-1497636577773-f1231844b336?auto=format&fit=crop&w=600&q=80" alt="Outdoor Park Seating">
+          <div class="gallery-overlay">
+            <span>Karlsplatz Park Side</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact section-padding" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info fade-in-up">
+          <div>
+            <span class="badge-pill">Location & Hours</span>
+            <h2 style="font-size: 2.5rem; margin-top: 12px;">Drop By For Your Coffee Fix</h2>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+            <div class="info-details">
+              <h3>Address</h3>
+              <p>Treitlstraße 1, 1040 Wien, Austria<br>(Right at Karlsplatz / Resselpark near TU Wien)</p>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon"><i class="fa-solid fa-clock"></i></div>
+            <div class="info-details">
+              <h3>Opening Hours</h3>
+              <p><strong>Mon – Fri:</strong> 07:00 AM – 06:00 PM</p>
+              <p><strong>Sat – Sun:</strong> 09:30 AM – 06:00 PM</p>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon"><i class="fa-solid fa-train-subway"></i></div>
+            <div class="info-details">
+              <h3>Public Transit</h3>
+              <p>U1, U2, U4 Karlsplatz | Tram 1, 62, Badner Bahn (Resselgasse)</p>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon"><i class="fa-solid fa-credit-card"></i></div>
+            <div class="info-details">
+              <h3>Payment Methods</h3>
+              <p>Cash, Bankomat / Debit Cards, Credit Card, Apple Pay / NFC</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-container fade-in-up">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2659.328329615569!2d16.366710376887553!3d48.1983086474668!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x476d07823f669fb1%3A0x6b107bc4f25b2a0c!2sTreitlstra%C3%9Fe%201%2C%201040%20Wien%2C%20Austria!5e0!3m2!1sen!2sat!4v1710000000000!5m2!1sen!2sat" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <span class="logo-badge"><i class="fa-solid fa-mug-hot"></i></span>
+            Knockbox
+          </a>
+          <p>Vienna's premier specialty coffee stand at Karlsplatz. Serving in-house roasted coffee, croissants, and organic drinks from 7:00 AM daily.</p>
+          <div class="social-links">
+            <a href="https://www.facebook.com/Knockbox-531909790304437" target="_blank" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/knockboxvienna" target="_blank" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#menu">Menu Highlights</a></li>
+            <li><a href="#why-us">Why Us</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Favorites</h4>
+          <ul class="footer-links">
+            <li><a href="#menu">Flat White</a></li>
+            <li><a href="#menu">Very Dirty Chai</a></li>
+            <li><a href="#menu">Fresh Croissants</a></li>
+            <li><a href="#menu">Oatly Oat Latte</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact & Info</h4>
+          <p style="font-size: 0.9rem; margin-bottom: 8px;"><i class="fa-solid fa-envelope" style="color: var(--clr-caramel);"></i> knockbox@chello.at</p>
+          <p style="font-size: 0.9rem; margin-bottom: 8px;"><i class="fa-solid fa-map-pin" style="color: var(--clr-caramel);"></i> Treitlstraße 1, 1040 Wien</p>
+          <p style="font-size: 0.9rem;"><i class="fa-solid fa-euro-sign" style="color: var(--clr-caramel);"></i> €1–10 per person</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Knockbox Vienna. All rights reserved.</p>
+        <p>Crafted for Vienna Coffee Lovers</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Navbar Scroll Effect
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+
+    // Mobile Navigation Toggle
+    const mobileToggle = document.getElementById('mobileToggle');
+    const navMenu = document.getElementById('navMenu');
+
+    mobileToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+      const icon = mobileToggle.querySelector('i');
+      if (navMenu.classList.contains('active')) {
+        icon.classList.remove('fa-bars');
+        icon.classList.add('fa-xmark');
+      } else {
+        icon.classList.remove('fa-xmark');
+        icon.classList.add('fa-bars');
+      }
+    });
+
+    // Close Mobile Menu on Nav Link Click
+    document.querySelectorAll('.nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        navMenu.classList.remove('active');
+        const icon = mobileToggle.querySelector('i');
+        if (icon) {
+          icon.classList.remove('fa-xmark');
+          icon.classList.add('fa-bars');
+        }
+      });
+    });
+
+    // Menu Filter Logic
+    function filterMenu(category) {
+      const cards = document.querySelectorAll('.menu-card');
+      const buttons = document.querySelectorAll('.tab-btn');
+
+      buttons.forEach(btn => btn.classList.remove('active'));
+      event.target.classList.add('active');
+
+      cards.forEach(card => {
+        if (category === 'all' || card.dataset.category === category) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    // Scroll Reveal Animation Trigger
+    const observerOptions = {
+      threshold: 0.15,
+      rootMargin: "0px 0px -50px 0px"
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.fade-in-up').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
